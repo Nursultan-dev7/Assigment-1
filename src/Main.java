@@ -1,15 +1,23 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        Book book1 = new Book("Маленький принц", "Антуан де Сент-Экзюпери", 1943);
+        Book book2 = new Book("Властелин колец", "Дж. Р. Р. Толкин ", 1955);
+
+        User user = new User("Nursultan", 1);
+
+        Library library = new Library("Национальная академическая библиотека Республики Казахстан", "Astana");
+
+        library.showLibrary();
+        user.displayUser();
+
+        book1.getInfo();
+        book2.getInfo();
+
+        if (book1.getYear() == book2.getYear()) {
+            System.out.println("Books were published in the same year");
+        } else {
+            System.out.println("Books were published in different years");
         }
     }
 }
