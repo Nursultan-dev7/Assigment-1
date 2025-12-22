@@ -2,7 +2,7 @@ public class Main {
     public static void main(String[] args) {
 
         Book book1 = new Book("Маленький принц", "Антуан де Сент-Экзюпери", 1943);
-        Book book2 = new Book("Властелин колец", "Дж. Р. Р. Толкин ", 1955);
+        Book book2 = new Book("Властелин колец", "Дж. Р. Р. Толкин ", 1958);
 
         User user = new User("Nursultan", 1);
 
