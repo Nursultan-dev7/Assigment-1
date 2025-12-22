@@ -24,6 +24,6 @@ public class User {
     }
 
     public void displayUser() {
-        System.out.println("User: " + name + ", ID: ");
+        System.out.println("User: " + name + ", ID: " + userId);
     }
 }
