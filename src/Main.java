@@ -3,7 +3,16 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
 
-        // Книги
+        BookDAO.insertBook("Divergent", "Veronica Roth", 2011);
+
+        BookDAO.getBooks();
+
+        BookDAO.updateBookYear(1, 1955);
+
+        BookDAO.deleteBook(2);
+
+
+
         Book book1 = new Book("Маленький принц", "Антуан де Сент-Экзюпери", 1943);
         Book book2 = new Book("Властелин колец", "Дж. Р. Р. Толкин", 1958);
         Book book3 = new Book("Хоббит", "Дж. Р. Р. Толкин", 1937);
@@ -45,7 +54,7 @@ public class Main {
         do {
             System.out.print("\nВаш выбор: ");
             choice = scanner.nextInt();
-            scanner.nextLine(); // очистка буфера
+            scanner.nextLine();
 
             switch (choice) {
                 case 1:
